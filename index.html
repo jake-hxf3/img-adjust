@@ -2,11 +2,27 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Document</title>
+    <title>Image Adjustment</title>
     <link href="css/grid.css" rel="stylesheet">
     <link href="css/main.css" rel="stylesheet">
 </head>
-<body>
+<body>    
+    <section id="ctrls">
+        <h1>Image&nbsp;Adjustment with&nbsp;<span>CSS&nbsp;+&nbsp;JS</span></h1>
+
+        <label for="spc">Frame</label>
+        <input type="range" name="spc" min="0" max="100" value="0" data-unit="px">
+
+        <label for="col">Color</label>
+        <input type="color" name="col" value="#ff8000"> 
+
+        <label for="blur">Blur</label>
+        <input type="range" name="blur" min="0" max="100" value="0" data-unit="px">       
+    </section>
+
+    <div id="image">
+        <img src="images/temple-hall.png" alt="abandoned jedi temple hall">
+    </div>
     
     <script src="js/main.js"></script>
 </body>
