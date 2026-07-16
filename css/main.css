@@ -1,3 +1,88 @@
-.hidden{
-    display: none;
+:root {
+    --col: #ff5000;
+    --spc: 20px;
+    --blur: 10px;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    background-color: rgb(69, 38, 97);
+    padding: 2rem 1rem;
+}
+
+
+#ctrls {
+    padding: 1rem;
+    margin: 2rem 1rem;
+    border: rgb(255, 255, 0) solid 3px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: rgb(255, 252, 176);
+}
+
+#ctrls h1 {
+    color: rgb(255, 255, 136);
+    font-size: 2.25rem;
+    margin-bottom: 4rem;
+}
+
+#ctrls input {
+    display: block;
+    margin-bottom: 4rem;    
+}
+
+#ctrls input[type="range"] {
+    width: 90%;
+    -webkit-appearance: none;
+    background: transparent;
+
+    &::-webkit-slider-runnable-track{
+        background: white !important;
+        height: 1.25rem;
+    }
+
+    &::-moz-range-track{
+        background: white  !important;
+        height: 1.25rem;
+    }
+
+    &::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        width: 7%;
+        aspect-ratio: 1/1;
+        transform: rotate(45deg);
+        border-radius: 3px;
+        background: #ffffff;
+        cursor: pointer;
+        margin-top: 0; /* You need to specify a margin in Chrome, but in Firefox and IE it is automatic */
+        box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d; /* Add cool effects to your sliders! */
+    }
+
+}
+
+
+#ctrls input[type="color"] {
+    width: 80%;
+    height: 2rem;
+}
+
+#ctrls label {
+    display: block;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+    text-align: center;
+}
+
+#image {
+    margin: 2rem 1rem;
+    padding: var(--spc);
+    background: var(--col);
+    filter: blur(var(--blur));
+}
+
+@media screen and (max-width: 768px) {
+    
 }
