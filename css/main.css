@@ -38,7 +38,7 @@ body {
 
 #ctrls input[type="range"] {
     width: 90%;
-    -webkit-appearance: none;
+    appearance: none;
     background: transparent;
 
     &::-webkit-slider-runnable-track{
