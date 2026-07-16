@@ -2,24 +2,27 @@
     --col: #ff5000;
     --spc: 20px;
     --blur: 10px;
+    font-size: clamp(9px, 1vw, 16px);
 }
 
 body {
     font-family: Georgia, 'Times New Roman', Times, serif;
     display: flex;
+    justify-content: space-around;
     background-color: rgb(69, 38, 97);
-    padding: 2rem 1rem;
+    padding: 2rem 1vw;
 }
 
 
 #ctrls {
     padding: 1rem;
-    margin: 2rem 1rem;
+    /*margin: 2rem 1rem;*/
     border: rgb(255, 255, 0) solid 3px;
     display: flex;
     flex-direction: column;
     align-items: center;
     color: rgb(255, 252, 176);
+    width: min-content;
 }
 
 #ctrls h1 {
@@ -39,12 +42,16 @@ body {
     background: transparent;
 
     &::-webkit-slider-runnable-track{
-        background: white !important;
+        background: rgb(179, 0, 255) !important;
+        box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d;
+        border: 3px solid rgb(203, 216, 17);
         height: 1.25rem;
     }
 
     &::-moz-range-track{
-        background: white  !important;
+        background: rgb(179, 0, 255) !important;
+        box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d;
+        border: 3px solid rgb(203, 216, 17);
         height: 1.25rem;
     }
 
@@ -54,7 +61,18 @@ body {
         aspect-ratio: 1/1;
         transform: rotate(45deg);
         border-radius: 3px;
-        background: #ffffff;
+        background: #fffd7b;
+        cursor: pointer;
+        margin-top: 0; /* You need to specify a margin in Chrome, but in Firefox and IE it is automatic */
+        box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d; /* Add cool effects to your sliders! */
+    }
+
+    &::-moz-range-thumb {
+        width: 7%;
+        aspect-ratio: 1/1;
+        transform: rotate(45deg);
+        border-radius: 3px;
+        background: #fffd7b;
         cursor: pointer;
         margin-top: 0; /* You need to specify a margin in Chrome, but in Firefox and IE it is automatic */
         box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d; /* Add cool effects to your sliders! */
@@ -66,7 +84,14 @@ body {
 #ctrls input[type="color"] {
     width: 80%;
     height: 2rem;
+    border: 3px solid rgb(203, 216, 17);
+    padding: 0;
+
+    &::-webkit-color-swatch-wrapper {
+        padding: 0;
+    }
 }
+
 
 #ctrls label {
     display: block;
@@ -77,12 +102,67 @@ body {
 }
 
 #image {
-    margin: 2rem 1rem;
+    margin-left: 2rem;
+    max-width: 80%;
+}
+
+#image img {
     padding: var(--spc);
     background: var(--col);
     filter: blur(var(--blur));
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 990px) {
+    body {
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    #ctrls {
+        width: max-content;
+        margin-bottom: 4rem;
+        border: 0;
+    }
     
+    #ctrls h1 {
+        font-size: 2rem;
+    }
+
+    #ctrls label {
+        font-size: 1.7rem;
+    }
+
+    #ctrls input[type="range"] {
+        &::-webkit-slider-runnable-track{
+            height: 1.8rem;
+        }
+
+        &::-moz-range-track{
+            height: 1.8rem;
+        }
+    }
+
+    #ctrls input[type="color"] {
+        height: 3rem;
+    }
+}
+
+@media screen and (min-width: 1700px) {
+    #ctrls {
+        padding-inline: 3rem;
+        flex-wrap: wrap;
+    }
+
+    #ctrls h1 {
+        font-size: 3.25rem;
+    }
+
+    #ctrls label {
+        font-size: 2rem;
+    }
+
+    #image {
+        width: 70%;
+    }
 }

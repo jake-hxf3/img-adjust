@@ -11,17 +11,18 @@
         <h1>Image&nbsp;Adjustment with&nbsp;<span>CSS&nbsp;+&nbsp;JS</span></h1>
 
         <label for="spc">Frame</label>
-        <input type="range" name="spc" min="0" max="100">
+        <input type="range" name="spc" min="0" max="100" value="0" data-unit="px">
 
         <label for="col">Color</label>
         <input type="color" name="col" value="#ff8000"> 
 
         <label for="blur">Blur</label>
-        <input type="range" name="blur" min="0" max="100">       
+        <input type="range" name="blur" min="0" max="100" value="0" data-unit="px">       
     </section>
 
-
-    <img id="image" src="images/temple-hall.png" alt="abandoned jedi temple hall">
+    <div id="image">
+        <img src="images/temple-hall.png" alt="abandoned jedi temple hall">
+    </div>
     
     <script src="js/main.js"></script>
 </body>
