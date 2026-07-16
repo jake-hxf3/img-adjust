@@ -13,10 +13,16 @@
         <label for="spc">Frame</label>
         <input type="range" name="spc" min="0" max="100" value="0" data-unit="px">
 
-        <label for="col">Color</label>
+        <label for="col">Frame Color</label>
         <input type="color" name="col" value="#ff8000"> 
 
-        <label for="blur">Blur</label>
+        <select name="cust" id="cust-fx">
+            <option value="Blur">Blur</option>
+            <option value="Brightness">Brightness</option>
+            <option value="Contrast">Contrast</option>
+        </select>
+
+        <label for="blur" class="hidden">Custom Effect Amount</label>
         <input type="range" name="blur" min="0" max="100" value="0" data-unit="px">       
     </section>
 

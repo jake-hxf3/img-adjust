@@ -45,14 +45,14 @@ body {
         background: rgb(179, 0, 255) !important;
         box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d;
         border: 3px solid rgb(203, 216, 17);
-        height: 1.25rem;
+        height: 1.5rem;
     }
 
     &::-moz-range-track{
         background: rgb(179, 0, 255) !important;
         box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d;
         border: 3px solid rgb(203, 216, 17);
-        height: 1.25rem;
+        height: 1.5rem;
     }
 
     &::-webkit-slider-thumb {
